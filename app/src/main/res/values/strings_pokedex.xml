@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Textos de la versión mejorada. Prefijo m_ para no chocar con strings.xml de la práctica base. -->
+<resources>
+    <!-- Buscador y filtros -->
+    <string name="m_buscar_hint">Buscar por nombre o número</string>
+    <string name="m_buscar">Buscar</string>
+    <string name="m_selecciona">Selecciona un Pokémon</string>
+    <string name="m_filtro_generacion_desc">Filtrar por generación</string>
+    <string name="m_filtro_tipo_desc">Filtrar por tipo</string>
+    <string name="m_todas">Todas</string>
+    <string name="m_todos">Todos</string>
+    <string name="m_generacion">Gen %1$d</string>
+    <string name="m_formato_resultados">%1$d de %2$d Pokémon</string>
+    <string name="m_sin_resultados">Ningún Pokémon coincide con los filtros</string>
+
+    <!-- Estado de los datos (caché y red) -->
+    <string name="m_estado_actualizado">Pokédex actualizada desde WikiDex</string>
+    <string name="m_estado_cache">Datos guardados en el dispositivo (%1$s)</string>
+    <string name="m_estado_sin_conexion">Sin conexión: se muestran los datos ya guardados</string>
+    <string name="m_estado_error">No se pudo cargar la Pokédex</string>
+    <string name="m_reintentar">Reintentar</string>
+    <string name="m_nuevos">%1$d Pokémon nuevos en WikiDex</string>
+    <string name="m_recargar">Actualizar datos</string>
+    <string name="m_borrar_cache">Borrar datos guardados</string>
+    <string name="m_cache_borrada">Datos guardados borrados</string>
+
+    <!-- Antigüedad -->
+    <string name="m_hace_momento">hace un momento</string>
+    <string name="m_hace_min">hace %1$d min</string>
+    <string name="m_hace_horas">hace %1$d h</string>
+    <string name="m_hace_dias">hace %1$d d</string>
+
+    <!-- Ficha -->
+    <string name="m_ficha_cerrar">Cerrar</string>
+    <string name="m_ficha_ver_wiki">Ver en WikiDex</string>
+    <string name="m_ficha_cargando">Cargando descripción…</string>
+    <string name="m_ficha_sin_descripcion">WikiDex no tiene descripción para este Pokémon.</string>
+    <string name="m_ficha_origen_cache">Desde la caché (%1$s)</string>
+    <string name="m_ficha_origen_red">Actualizado ahora desde WikiDex</string>
+    <string name="m_ficha_error">No se pudo cargar la ficha. Revisa tu conexión e inténtalo de nuevo.</string>
+    <string name="m_imagen_desc">Imagen del Pokémon</string>
+    <string name="m_sin_navegador">No hay un navegador para abrir WikiDex</string>
+
+    <string name="m_creditos">Datos e imágenes: WikiDex (wikidex.net) · textos bajo licencia CC BY-SA 3.0</string>
+</resources>
